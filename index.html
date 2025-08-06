@@ -5,14 +5,11 @@
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kape Kalakal - Authentic Filipino Coffee Experience</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script type="module" crossorigin src="/assets/index-BfntARDS.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-D632TLV2.css" />
+    <link rel="stylesheet" crossorigin href="/assets/index-D632TLV2.css">
   </head>
   <body>
     <!-- Navigation -->
@@ -29,21 +26,11 @@
           <a href="#cart" class="nav-link cart-link" data-page="cart">
             Cart (<span id="cart-count">0</span>)
           </a>
-          <a
-            href="#orders"
-            class="nav-link hidden"
-            id="orders-link"
-            data-page="orders"
-            >My Orders</a
-          >
+          <a href="#orders" class="nav-link hidden" id="orders-link" data-page="orders">My Orders</a>
         </div>
 
         <div class="nav-actions">
-          <button
-            id="dark-mode-toggle"
-            class="btn-icon"
-            title="Toggle Dark Mode"
-          >
+          <button id="dark-mode-toggle" class="btn-icon" title="Toggle Dark Mode">
             <span class="dark-mode-icon">🌙</span>
           </button>
           <button id="login-btn" class="btn-primary">Login</button>
@@ -59,22 +46,15 @@
         <div class="hero-section">
           <div class="hero-content">
             <h1 class="hero-title">Welcome to Kape Kalakal</h1>
-            <p class="hero-subtitle">
-              Experience the rich flavors of authentic Filipino coffee culture
-            </p>
+            <p class="hero-subtitle">Experience the rich flavors of authentic Filipino coffee culture</p>
             <p class="hero-description">
-              From the highlands of Batangas to your cup - discover premium
-              Filipino coffee beans, traditional kakanin, and delightful
-              pastries that bring the warmth of Filipino hospitality to every
-              sip.
+              From the highlands of Batangas to your cup - discover premium Filipino coffee beans,
+              traditional kakanin, and delightful pastries that bring the warmth of Filipino hospitality to every sip.
             </p>
             <button class="btn-cta" data-page="shop">Shop Now</button>
           </div>
           <div class="hero-image">
-            <img
-              src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600&h=400&fit=crop&crop=center"
-              alt="Filipino coffee plantation"
-            />
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600&h=400&fit=crop&crop=center" alt="Filipino coffee plantation" />
           </div>
         </div>
 
@@ -85,26 +65,17 @@
               <div class="feature-card">
                 <div class="feature-icon">☕</div>
                 <h3>Premium Kapeng Barako</h3>
-                <p>
-                  Authentic liberica coffee beans from Batangas, known for their
-                  bold and robust flavor.
-                </p>
+                <p>Authentic liberica coffee beans from Batangas, known for their bold and robust flavor.</p>
               </div>
               <div class="feature-card">
                 <div class="feature-icon">🍰</div>
                 <h3>Traditional Kakanin</h3>
-                <p>
-                  Freshly made Filipino rice cakes and delicacies that pair
-                  perfectly with our coffee.
-                </p>
+                <p>Freshly made Filipino rice cakes and delicacies that pair perfectly with our coffee.</p>
               </div>
               <div class="feature-card">
                 <div class="feature-icon">🏡</div>
                 <h3>Family Recipes</h3>
-                <p>
-                  Time-honored recipes passed down through generations of
-                  Filipino coffee masters.
-                </p>
+                <p>Time-honored recipes passed down through generations of Filipino coffee masters.</p>
               </div>
             </div>
           </div>
@@ -119,24 +90,14 @@
           <!-- Search Bar -->
           <div class="search-section">
             <div class="search-container">
-              <input
-                type="text"
-                id="product-search"
-                placeholder="Search for coffee, pastries, kakanin..."
-                class="search-input"
-              />
+              <input type="text" id="product-search" placeholder="Search for coffee, pastries, kakanin..." class="search-input">
               <button class="search-btn">🔍</button>
-              <div
-                id="search-suggestions"
-                class="search-suggestions hidden"
-              ></div>
+              <div id="search-suggestions" class="search-suggestions hidden"></div>
             </div>
           </div>
 
           <div class="shop-filters">
-            <button class="filter-btn active" data-filter="all">
-              All Products
-            </button>
+            <button class="filter-btn active" data-filter="all">All Products</button>
             <button class="filter-btn" data-filter="coffee">Coffee</button>
             <button class="filter-btn" data-filter="pastries">Pastries</button>
             <button class="filter-btn" data-filter="kakanin">Kakanin</button>
@@ -158,9 +119,7 @@
             <div class="cart-total">
               <span>Total: ₱<span id="cart-total">0.00</span></span>
             </div>
-            <button id="checkout-btn" class="btn-cta">
-              Proceed to Checkout
-            </button>
+            <button id="checkout-btn" class="btn-cta">Proceed to Checkout</button>
           </div>
         </div>
       </section>
@@ -184,11 +143,11 @@
         <form id="login-form">
           <div class="form-group">
             <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required />
+            <input type="email" id="email" name="email" required>
           </div>
           <div class="form-group">
             <label for="password">Password:</label>
-            <input type="password" id="password" name="password" required />
+            <input type="password" id="password" name="password" required>
           </div>
           <button type="submit" class="btn-primary">Login</button>
         </form>
@@ -221,11 +180,11 @@
               <span class="star" data-rating="4">★</span>
               <span class="star" data-rating="5">★</span>
             </div>
-            <input type="hidden" id="review-rating" name="rating" required />
+            <input type="hidden" id="review-rating" name="rating" required>
           </div>
           <div class="form-group">
             <label for="review-title">Review Title:</label>
-            <input type="text" id="review-title" name="title" required />
+            <input type="text" id="review-title" name="title" required>
           </div>
           <div class="form-group">
             <label for="review-text">Your Review:</label>
@@ -258,26 +217,19 @@
               <div class="form-row">
                 <div class="form-group">
                   <label for="delivery-name">Full Name:</label>
-                  <input type="text" id="delivery-name" name="name" required />
+                  <input type="text" id="delivery-name" name="name" required>
                 </div>
                 <div class="form-group">
                   <label for="delivery-phone">Phone Number:</label>
-                  <input type="tel" id="delivery-phone" name="phone" required />
+                  <input type="tel" id="delivery-phone" name="phone" required>
                 </div>
               </div>
               <div class="form-group">
                 <label for="delivery-address">Delivery Address:</label>
-                <textarea
-                  id="delivery-address"
-                  name="address"
-                  rows="3"
-                  required
-                ></textarea>
+                <textarea id="delivery-address" name="address" rows="3" required></textarea>
               </div>
               <div class="form-group">
-                <label for="delivery-notes"
-                  >Special Instructions (Optional):</label
-                >
+                <label for="delivery-notes">Special Instructions (Optional):</label>
                 <textarea id="delivery-notes" name="notes" rows="2"></textarea>
               </div>
             </form>
@@ -287,28 +239,28 @@
             <h3>Payment Method</h3>
             <div class="payment-methods">
               <label class="payment-option">
-                <input type="radio" name="payment" value="gcash" checked />
+                <input type="radio" name="payment" value="gcash" checked>
                 <span class="payment-label">
                   <span class="payment-icon">💳</span>
                   GCash
                 </span>
               </label>
               <label class="payment-option">
-                <input type="radio" name="payment" value="paymaya" />
+                <input type="radio" name="payment" value="paymaya">
                 <span class="payment-label">
                   <span class="payment-icon">💰</span>
                   PayMaya
                 </span>
               </label>
               <label class="payment-option">
-                <input type="radio" name="payment" value="cod" />
+                <input type="radio" name="payment" value="cod">
                 <span class="payment-label">
                   <span class="payment-icon">💵</span>
                   Cash on Delivery
                 </span>
               </label>
               <label class="payment-option">
-                <input type="radio" name="payment" value="bank" />
+                <input type="radio" name="payment" value="bank">
                 <span class="payment-label">
                   <span class="payment-icon">🏦</span>
                   Bank Transfer
@@ -333,5 +285,6 @@
     <div id="notification-toast" class="notification-toast hidden">
       <span id="notification-message"></span>
     </div>
+
   </body>
 </html>
